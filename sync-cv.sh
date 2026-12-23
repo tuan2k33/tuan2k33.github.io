@@ -30,6 +30,6 @@ cp "$SRC" "$ALL"
 echo "$HASH" > "$STAMP"
 cd "$DIR"
 git add .
-git commit -q -m "Update CV (EN and VI)"
+git commit -q -m "Update"
 git push -q
-echo "✓ Đã cập nhật CV: $SITE/cv-nguyen-quoc-tuan.pdf, -en.pdf và -vi.pdf"
+echo "Đã cập nhật"
